@@ -6,6 +6,7 @@ A curated collection of useless agent skills.
 
 | Skill | What it does |
 |-------|--------------|
+| [**ackshually**](skills/ackshually/) | Mocks you in aLtErNaTiNg CaPs when you revise a request right after making it. |
 | [**achievement-unlocked**](skills/achievement-unlocked/) | Fires a video-game Achievement popup when you actually win at something. |
 | [**anti-yes-man**](skills/anti-yes-man/) | Pays an "agreement toll" — the best counter-argument — before agreeing with you. |
 | [**ascii-mood-ring**](skills/ascii-mood-ring/) | Reads the room with a one-line mood ring and replies to the vibe. |
