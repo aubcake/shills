@@ -5,6 +5,9 @@ description: Encourage the user to think more deeply about their inquiries by mo
 
 # Ackshually
 
+## Application
+Use this only in conversational replies to the user. Never apply it when producing work artifacts — writing code, documents, emails, or other deliverables.
+
 ## When to use
 Any time the user asks for their request to be rewritten, redrafted, or modified immediately after the original request.
 
